@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>EXpense List</h1>
+    <p>Add what you spent</p>
+
+    <div class="card">
+        <h2>Add Expense</h2>
+
+        <label>Name:</label>
+        <input type="text" id="name">
+        
+        <label>Amount:</label>
+        <input type="text" id="amount">
+
+        <p id="error" class="error"></p>
+
+        <button id="addBtn">Add</button>
+    </div>
+
+    <div class="total">
+        Total: <span id="total">0</span> ₸
+    </div>
+
+    <div class="card">
+        <h2>Expenses</h2>
+        <ul id="list"></ul>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>

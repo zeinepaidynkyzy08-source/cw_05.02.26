@@ -1,0 +1,47 @@
+body{
+    background: cadetblue;
+    text-align: center;
+}
+
+.card{
+    background: white;
+    width: 400px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+input{
+    width: 400px;
+    padding: 5px;
+    margin: 5px 0 15px;
+}
+
+button{
+    width: 400px;
+    padding: 10px;
+    background: rgb(25, 95, 130);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.error{
+    color: red;
+}
+.total{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.delete{
+    color: red;
+    cursor: pointer;
+}
